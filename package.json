@@ -1,48 +1,26 @@
 {
-  "name": "@material/web",
-  "version": "0.1.0-alpha.0",
-  "publishConfig": {
-    "access": "public"
-  },
-  "description": "Material web components",
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/material-components/material-web.git"
-  },
-  "license": "Apache-2.0",
-  "bugs": {
-    "url": "https://github.com/material-components/material-web/issues"
-  },
-  "homepage": "https://github.com/material-components/material-web#readme",
+  "name": "palacio-ferreyra",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
   "scripts": {
-    "clean": "npm run clean:sass && npm run clean:ts",
-    "clean:sass": "find . -name '*.css*' -type f -delete",
-    "clean:ts": "tsc --build --clean",
-    "build": "npm run build:sass && npm run build:ts",
-    "prebuild:sass": "[ -d node_modules/@material/web ] || (mkdir -p node_modules/@material && ln -s ../../ node_modules/@material/web)",
-    "build:sass": "sass --style=compressed --load-path=node_modules --load-path=node_modules/sass-true/sass $(ls -d */ | grep -v node_modules)",
-    "prebuild:ts": "find . -name '*.css' -type f | xargs node css-to-ts.js",
-    "build:ts": "tsc"
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "lint": "oxlint",
+    "preview": "vite preview"
   },
-  "files": [
-    "**/*.js",
-    "**/*.js.map",
-    "**/*.d.ts",
-    "**/*.scss",
-    "!css-to-ts.js",
-    "!**/test/**",
-    "!**/testing/**",
-    "!**/*_test.*"
-  ],
   "dependencies": {
-    "lit": "^2.3.0",
-    "tslib": "^2.4.0"
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.7"
   },
   "devDependencies": {
-    "@types/jasmine": "^4.0.3",
-    "jasmine": "^4.2.0",
-    "sass": "^1.52.3",
-    "sass-true": "^6.1.0",
-    "typescript": "~4.7.3"
+    "@types/node": "^26.6.6",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "oxlint": "^1.94.0",
+    "typescript": "~7.0.2",
+    "vite": "^8.4.0"
   }
 }

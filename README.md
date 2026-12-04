@@ -1,36 +1,31 @@
-# Material Web
+# Palacio Ferreyra — web demo
 
-> IMPORTANT: Material Web is a work in progress and subject to major changes
-> until 1.0 release.
+Sitio web del **Museo Superior de Arte Evita — Palacio Ferreyra**, implementado a partir del archivo de Figma [`museo--palacio-ferreyra`](https://www.figma.com/design/UmFY2mB6Vxsm3JmxoAjU6X/museo--palacio-ferreyra).
 
-Material Web is Google’s UI toolkit for building beautiful, accessible web
-applications. Material Web is implemented as a collection of
-[web components](https://developer.mozilla.org/en-US/docs/Web/Web_Components).
+## Qué incluye
 
-The Material team is currently working on
-[Material You](https://material.io/blog/announcing-material-you) (Material
-Design 3) support for Material components.
+- Home mobile-first (hero rojo, exposiciones, eventos, membresía, footer)
+- Login de mentira con validación de contraseña del diseño
+- Compra de entradas de mentira en 4 pasos: Fecha → Cantidad → Datos → Pagar
+- Confirmación con stub de ticket (localStorage, sin pagos reales)
 
-Developers using this library should expect some big changes as we work to
-improve our codebase and ease of use and implement the newest Material Design.
+## Tokens de diseño (Figma)
 
-A few notable changes you should expect:
+- Acento `#B50A0A`
+- Marca `#0C1A1E`
+- Footer `#CFC6B8`
+- Celeste de progreso `#C9D8EC`
+- Tipografías: Raleway + Libre Baskerville
+- Botones y campos con esquinas vivas (`border-radius: 0`)
 
--   UX changes as we adopt the new designs (production users will definitely
-    want to pin to an appropriate release, not mainline)
--   A single npm package (`@material/web`)
--   Simplification of tag name prefixes to `md-` (CSS custom properties will be
-    `--md-`)
--   Components as top-level folders which contain all variants
+## Desarrollo
 
-Example: `top-app-bar` and `top-app-bar-fixed` will be placed in the same
-folder: `top-app-bar` - Components with variant attributes will be split into
-several variant components:
+```bash
+npm install
+npm run dev
+```
 
-Example: `mwc-button` will be split into `md-text-button`, `md-filled-button`,
-`md-tonal-button`, `md-outlined-button`, etc
+## Demo de login
 
-> Note: Looking for Material 2? MWC components are now on the
-> [`mwc` branch](https://github.com/material-components/material-web/tree/mwc).
-
-esto es un cambio solo para probar los pull y push en algo que baje
+Cualquier correo válido + contraseña con mayúscula, minúscula y número (ej. `Museo123`).  
+Para forzar error: `error@demo.com`.
